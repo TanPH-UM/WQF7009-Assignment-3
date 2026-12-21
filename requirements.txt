@@ -6,5 +6,6 @@ matplotlib
 scikit-learn
 grad-cam
 lime
+scikit-image
 kagglehub
 jupyter
