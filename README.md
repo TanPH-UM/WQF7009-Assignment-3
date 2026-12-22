@@ -14,7 +14,7 @@ Open `chest_xray_xai.ipynb` and run all cells.
 The notebook downloads the dataset with `kagglehub` (https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia, version 2) and copies `train`, `test` and `val` into `data/chest_xray`.
 
 ## Trained models
-The results in the report come from the trained models `vgg16_chest_xray.pt`, `resnet18_chest_xray.pt` and `smallcnn_chest_xray.pt` (seed `26062857`).
+The results in the report come from the trained models `vgg16_chest_xray.pt`, `resnet18_chest_xray.pt` and `densenet121_chest_xray.pt` (seed `26062857`).
 Download them from the [Releases](https://github.com/TanPH-UM/WQF7009-Assignment-3/releases) page and place them in the repository root.
 The notebook then loads them instead of training.
 
